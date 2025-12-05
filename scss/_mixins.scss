@@ -1,0 +1,16 @@
+@mixin flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@mixin section-padding {
+  padding: 40px 10%;
+}
+
+@mixin card-style {
+  background-color: $card-bg;
+  border-radius: 12px;
+  padding: 15px;
+  border: 1px solid $border-color;
+}

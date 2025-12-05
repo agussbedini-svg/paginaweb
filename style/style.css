@@ -1,0 +1,253 @@
+/* ===== RESET ===== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #0d0d0d;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== NAVBAR / HEADER ===== */
+header{
+    width: 100%;
+    background-color: #111;
+    border-bottom: 1px solid #333;
+}
+
+.navbar{
+    width: 90%;
+    margin: auto;
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    width: 120px;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a{
+    color: #ff6a17;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover{
+    color: #ffffff;
+}
+
+/* ===== HERO (INICIO) ===== */
+.hero{
+    min-height: 80vh;
+    padding: 60px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text{
+    width: 50%;
+}
+
+.hero-text h1{
+    font-size: 48px;
+    margin-bottom: 15px;
+    color: #ff6a17;
+}
+
+.hero-text p{
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #dddddd;
+}
+
+.btn{
+    display: inline-block;
+    padding: 10px 22px;
+    background-color: #ff6a17;
+    color: #000;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background-color: #ff8745;
+}
+
+.hero-img img{
+    width: 380px;
+    max-width: 100%;
+    filter: drop-shadow(0 0 10px #ff6a17);
+}
+
+/* ===== SECCIONES GENERALES ===== */
+.info,
+.section{
+    padding: 40px 10%;
+    text-align: center;
+}
+
+.info h2,
+.section h1,
+.section h2{
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #ff6a17;
+}
+
+.info p,
+.section p{
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+    color: #dddddd;
+}
+
+/* ===== GRID PARA PRODUCTOS / GALERÍA ===== */
+.grid{
+    padding: 40px 10%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card{
+    background-color: #141414;
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid #222;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #ff6a17aa;
+}
+
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.card h3{
+    color: #ff6a17;
+    margin-bottom: 8px;
+}
+
+/* ===== FORMULARIO CONTACTO ===== */
+form{
+    max-width: 450px;
+    margin: 30px auto;
+    background-color: #141414;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #222;
+    text-align: left;
+}
+
+form label{
+    display: block;
+    margin-bottom: 5px;
+    color: #ff6a17;
+}
+
+form input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #1f1f1f;
+    color: #ffffff;
+}
+
+/* iframe mapa */
+iframe{
+    width: 90%;
+    max-width: 700px;
+    height: 320px;
+    border: 0;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 40px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background-color: #111;
+    border-top: 1px solid #333;
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 40px;
+}
+
+footer h2{
+    color: #ff6a17;
+    margin-bottom: 10px;
+}
+
+footer p{
+    color: #cccccc;
+    margin-top: 10px;
+}
+
+/* Redes sin puntos y prolijas */
+footer .social{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+footer .social li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 8px;
+    background-color: #ff6a17;
+    transition: 0.3s;
+}
+
+footer .social li a:hover{
+    background-color: #ff8745;
+}
+
+/* ===== RESPONSIVE CELU ===== */
+@media (max-width: 768px){
+
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text{
+        width: 100%;
+    }
+
+    .nav-links{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,30 @@
+.navbar-custom {
+  @include flex-between;
+  width: 90%;
+  margin: auto;
+  padding: 15px 0;
+}
+
+.btn-main {
+  display: inline-block;
+  padding: 10px 22px;
+  background-color: $primary-color;
+  color: #000;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.card-base {
+  @include card-style;
+  text-align: center;
+  transition: 0.3s;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(255, 106, 23, 0.6);
+  }
+}
+
+.card-product {
+  @extend .card-base;
+}
